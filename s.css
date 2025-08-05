@@ -1,0 +1,28 @@
+p{
+   font-family:'Times New Roman', Times, serif ; 
+   font-style: italic;
+   font-size: 1.5em;
+}
+#p1{
+    color: red;
+}
+.c1{
+    color: blue;
+}
+a:link{
+    font-size: 2em;
+}
+a:hover{
+    color: red;
+    font-size: 4em;
+}
+a:visited{
+    color: green;
+}
+body{
+    background-image: url("im2.jpeg");
+    /* background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100%; */
+}
+
